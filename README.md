@@ -2,6 +2,10 @@
 
 A full-stack web application for organizing family schedules, shared tasks, notes and reminders in one place.
 
+## Live Application
+
+[Open Family Planner](https://family-calendar-3zt.pages.dev)
+
 ## Features
 
 - User registration and JWT authentication.
