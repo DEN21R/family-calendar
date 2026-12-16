@@ -29,6 +29,16 @@ A full-stack web application for organizing family schedules, shared tasks, note
 - `calendar_client/` — React frontend, calendar interface and application state.
 - `calendar_server/` — Express API, database models, authentication and reminder services.
 
+## Screenshots
+
+![Family Planner screenshot 1](1f.png)
+
+![Family Planner screenshot 2](2f.png)
+
+![Family Planner screenshot 3](3f.png)
+
+![Family Planner screenshot 4](4f.png)
+
 ## Author
 
 DEN21R
